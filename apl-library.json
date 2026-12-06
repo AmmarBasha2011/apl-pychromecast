@@ -1,0 +1,20 @@
+{
+  "name": "pychromecast",
+  "package": "PyChromecast",
+  "version": "1.0.0",
+  "title": "مكتبة pychromecast — مكتبة pychromecast للغة APL للغة APL",
+  "description": "مكتبة pychromecast للغة APL. كلمات عربية للغة APL تلف حزمة pychromecast.",
+  "entry": "pychromecast_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyChromecast"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pychromecast"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pychromecast"
+}
